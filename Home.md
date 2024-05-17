@@ -1,1 +1,1 @@
-Welcome to the team17-GlobalNomad wiki!
+기초셋팅
